@@ -64,7 +64,7 @@ export declare class MongoDBManager implements IDataStoreManager {
         trxQueue?: TTrx;
         ignoreUndefined?: boolean;
     }): Promise<GetReturnType<TTrx, UpdateResult>>;
-    UpdateAsNative<T, TTrx extends IMongoDBTransactionQueue | void = IMongoDBTransactionQueue>(collectionName: CollectionName, filter: FilterTypeNullable<T> | FilterTypeOrAnd<T>, update: UpdateFilter<T> | Partial<T>, options?: {
+    UpdateAsNative<T, TTrx extends IMongoDBTransactionQueue | void = IMongoDBTransactionQueue>(collectionName: CollectionName, filter: FilterTypeNullable<T> | FilterTypeOrAnd<T>, update: UpdateFilter<T>, options?: {
         trxQueue?: TTrx;
         upsert?: boolean;
     }): Promise<GetReturnType<TTrx, UpdateResult>>;

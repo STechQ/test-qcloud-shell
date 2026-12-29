@@ -229,7 +229,7 @@ export interface IDataStoreManager {
         trxQueue?: TTrx;
         ignoreUndefined?: boolean;
     }): Promise<GetReturnType<TTrx, UpdateResult>>;
-    UpdateAsNative<T, TTrx extends IMongoDBTransactionQueue | void = IMongoDBTransactionQueue>(collectionName: CollectionName, filter: FilterTypeNullable<T> | FilterTypeOrAnd<T>, update: UpdateFilter<T> | Partial<T>, options?: {
+    UpdateAsNative<T, TTrx extends IMongoDBTransactionQueue | void = IMongoDBTransactionQueue>(collectionName: CollectionName, filter: FilterTypeNullable<T> | FilterTypeOrAnd<T>, update: UpdateFilter<T>, options?: {
         trxQueue?: TTrx;
     }): Promise<GetReturnType<TTrx, UpdateResult>>;
     GetAndUpdateNative<T, TTrx extends IMongoDBTransactionQueue | void = IMongoDBTransactionQueue>(collectionName: CollectionName, filter: FilterTypeNullable<T> | FilterTypeOrAnd<T>, update: UpdateFilter<any>, options?: {

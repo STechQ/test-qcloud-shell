@@ -229,6 +229,12 @@ export declare const ErrorCodes: {
     readonly wm3154: "WM-3154";
     readonly wm3155: "WM-3155";
     readonly wm3156: "WM-3156";
+    readonly wm3168: "WM-3168";
+    readonly wm3169: "WM-3169";
+    readonly wm3170: "WM-3170";
+    readonly wm3171: "WM-3171";
+    readonly wm3172: "WM-3172";
+    readonly wm3173: "WM-3173";
     readonly js1000: "JS-1000";
     readonly js1001: "JS-1001";
     readonly js1002: "JS-1002";
